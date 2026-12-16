@@ -1,5 +1,9 @@
 .venv
+notes/
 data_cache/
 subsample_v2.parquet
 logs/
 _wd_shim/
+v3/*.parquet
+v3/lora_seed*/
+v3/smoke_test/
